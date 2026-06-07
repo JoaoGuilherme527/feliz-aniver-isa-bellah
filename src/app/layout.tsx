@@ -15,6 +15,9 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "BDay Isah",
   description: "Feliz Aniversário Isah!",
+  icons: {
+    icon: "/logo-bday-isa.ico",
+  },
 };
 
 export default function RootLayout({
